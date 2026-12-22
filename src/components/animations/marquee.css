@@ -1,0 +1,25 @@
+@keyframes glinesha-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.glinesha-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: glinesha-marquee 30s linear infinite;
+  will-change: transform;
+}
+
+.glinesha-marquee-group:hover .glinesha-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glinesha-marquee-track {
+    animation: none;
+  }
+}

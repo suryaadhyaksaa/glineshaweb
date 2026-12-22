@@ -46,11 +46,7 @@ export function PublicNavbar() {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <Link href="/" className="flex shrink-0 items-center gap-2.5">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={GLINESHA_LOGO_PATH}
-            alt="Logo GLINESHA"
-            className="h-9 w-9 shrink-0 rounded-md object-contain brightness-150 contrast-125"
-          />
+          <img src="/logo-glinesha.jpg?v=2" alt="Logo GLINESHA" className="mx-auto h-14 w-14 shrink-0 rounded-md object-contain brightness-150 contrast-125" />
           <div className="leading-none">
             <span className="block font-heading text-[15px] font-bold tracking-tight text-[#F4F6FA]">
               GLINESHA
